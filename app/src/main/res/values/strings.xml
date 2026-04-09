@@ -1,0 +1,193 @@
+<resources>
+    <string name="app_name">HiggsWellness</string>
+
+
+    <string name="healthy_recipes">
+Healthy Recipes  \n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. \n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. \n\n\n
+
+3. Vegetable Stir Fry  \n
+Carrots, broccoli, and peppers cooked lightly.  \n\n\n
+
+4. Oatmeal Breakfast  \n
+Oats with milk and fruits.  \n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado.  \n\n\n
+
+6. Boiled Eggs  \n
+Rich in protein and easy to prepare. \n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts.  \n\n\n
+
+8. Brown Rice and Beans  \n
+Healthy and full of fiber.  \n\n\n
+
+9. Baked Fish  \n
+Fish baked with lemon and spices.  \n\n\n
+
+10. Greek Yogurt with Honey  \n
+Good for digestion and very nutritious. \n\n\n
+</string>
+
+    <string name="nutrition">
+Nutrition Advice \n\n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. Great for vitamins, minerals, and fiber.\n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. Excellent source of lean protein.\n\n\n
+
+3. Vegetable Stir Fry \n
+Carrots, broccoli, and peppers cooked lightly. Packed with antioxidants and fiber.\n\n\n
+
+4. Oatmeal Breakfast \n
+Oats with milk and fruits. Supports heart health and keeps you full.\n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado. Rich in healthy fats and fiber.\n\n\n
+
+6. Boiled Eggs \n
+Rich in protein and easy to prepare. Helps muscle growth and brain function.\n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts. Provides protein, vitamins, and probiotics.\n\n\n
+
+8. Brown Rice and Beans \n
+Healthy and full of fiber. Great combination of complex carbs and protein.\n\n\n
+
+9. Baked Fish \n
+Fish baked with lemon and  spices. Excellent omega-3 fatty acids source.\n\n\n
+
+10. Greek Yogurt with Honey \n
+Good for digestion and very nutritious. Rich in protein and probiotics.\n\n\n
+
+11. Almonds \n
+A handful of almonds daily. Supports heart health and keeps you energized.\n\n\n
+
+12. Spinach Salad \n
+Spinach, cherry tomatoes, cucumbers, and olive oil. High in iron and vitamins.\n\n\n
+
+13. Quinoa Bowl \n
+Quinoa with vegetables and chickpeas. Complete protein with fiber.\n\n\n
+
+14. Cottage Cheese \n
+Low-fat cottage cheese with fruits. High protein and calcium.\n\n\n
+
+15. Lentil Soup \n
+Warm lentil soup with spices. Excellent source of plant protein and fiber.\n\n\n
+
+16. Berries Mix \n
+Blueberries, raspberries, and strawberries. Rich in antioxidants and vitamins.\n\n\n
+
+17. Sweet Potato \n
+Baked sweet potato. High in fiber and vitamin A.\n\n\n
+
+18. Chia Pudding \n
+Chia seeds soaked in milk or yogurt. Rich in omega-3s and fiber.\n\n\n
+
+19. Turkey Wrap \n
+Whole wheat wrap with turkey and veggies. Lean protein and complex carbs.\n\n\n
+
+20. Green Tea\n
+Unsweetened green tea. Boosts metabolism and rich in antioxidants.\n\n\n
+</string>
+    <string name="meditation">
+        Welcome to our daily meditation \n
+        1.Inner peace \n
+        2. love and calmness \n
+        3. One with the earth \n
+        4. Spiritual cleansing \n
+        5. feel the positive energy around you \n
+        6.We aid you in spiritual relaxation \n
+        7.
+
+    </string>
+    <string name="hydration">
+        hydration content \n
+        One should take care of their water intake to ensure a healthy body. \n
+        Taking in water aids in : \n
+        1.Increased health ensuring long health \n
+        2. It improves ones immune system  \n
+        3.It ensures healthy skin thus glowing  \n
+        4. It aids in digestion \n
+
+
+    </string>
+    <string name="exercise">
+        exercise content  \n
+        one should exercise for his well being \n
+        preventing aging of the joints and bone muscles \n
+        1. Ensures one to still remain active even at old age. \n
+        2. Build muscles ensuring one is able to do multiple activities \n
+        3. It ensures the immune remains active \n
+        4.Also one more thing is to flex \n
+
+    </string>
+    <string name="motivation">
+        motivation content \n
+        1. one should love ones self for who else will \n
+        2. every one is born to succeed but its one decision  affect it \n
+        3. for we are created to succeed for God is a winner \n
+        4. To succeed one must put up some elbow grease on it \n
+        5. Dont listen to all other things people say believe in yourself \n
+
+    </string>
+    <string name="goals">
+        Weekly goals  \n
+        1.one should place goals so one may succeed and accomplish a lot in short period \n
+        2. we aid you in focusing on your goals  \n
+        3.Our goals must aline with yours giving you a lot to be proud of \n
+        4.Believe in yourself for you shall succeed
+        5. Set daily goals for physical activity.\n
+        6. Aim to drink at least 6–8 glasses of water each day.\n
+        7. Set a goal to eat healthy meals regularly.\n
+        8. Maintain a consistent sleep schedule.\n
+        9. Work towards reducing stress levels.\n
+        10. Track your progress and celebrate small achievements.\n
+        11. Set weekly exercise targets.\n
+        12. Aim to maintain a healthy body weight.\n
+        13. Reduce intake of unhealthy foods.\n
+        14. Build a habit of regular health check-ups.\n
+        15. Improve mental well-being through positive thinking.\n
+    </string>
+    <string name="progress">
+        1. through efficiency we believe you may accomplish a lot \n
+        2. we will gide you in every step of the way \n
+        3. through discipline one can achieve success \n
+    </string>
+    <string name="check">
+        1. we will gide you in every step of the way \n
+        2. you may check your activities through our website or through contacting our number  \n
+        3. we will be here with you in every step of the way
+        4. Health is money for with
+        5. Drink enough water daily to stay hydrated.\n
+        6. Eat a balanced diet with fruits and vegetables.\n
+        7. Exercise regularly to keep your body strong.\n
+        8. Get enough sleep for proper rest and recovery.\n
+        9. Maintain good hygiene to prevent illness.\n
+        10. Manage stress through relaxation and positive habits.\n
+        11. Go for regular health check-ups.\n
+        12. Avoid harmful habits like smoking and excessive alcohol.\n
+        13. Practice good posture to protect your back and neck.\n
+        14. Take breaks and avoid sitting for long periods.\n
+        15. Spend time outdoors and get fresh air.\n
+        16. Wash your hands regularly to prevent infections.\n
+        17. Limit sugar and processed foods in your diet.\n
+        18. Stay socially connected for better mental health.\n
+        19. Protect your skin from excessive sun exposure.\n
+        20. Listen to your body and seek help when unwell.\n
+
+    </string>
+
+
+
+
+</resources>
